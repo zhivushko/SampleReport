@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cinema>
+    <studios>
+        <!-- Студии -->
+        <studio found="4 января 1992">
+            <image>
+                    <path></path>
+                    <url>https://i.pinimg.com/originals/be/cf/65/becf6539715ca5e8944191e5d8bdced0.png</url>
+            </image>
+            <name>СТВ</name>
+            <founder>Сергей Сельянов</founder>
+            <films>
+                <!-- Фильмы студии -->
+                <film year="2023" genre="Семейный">
+                    <image>
+                        <path></path>
+                        <url>https://i.pinimg.com/736x/28/05/38/2805387682112cffc00c8b825e342abd.jpg</url>
+                    </image>
+                    <name>По щучьему велению</name>
+                    <director>Александр Войтинский</director>
+                    <rating>5.8</rating>
+                    <actors>
+                        <!-- Актеры фильма -->
+                        <actor>
+                            <name>Никита Кологривый</name>
+                            <role>Емеля</role>
+                        </actor>
+                        <actor>
+                            <name>Мила Ершова</name>
+                            <role>Василиса</role>
+                        </actor>
+                        <actor>
+                        <name>Алина Алексеева</name>
+                            <role>Анфиса</role>
+                        </actor>
+                    </actors>
+                </film>
+
+                <film year="2021" genre="Семейный">
+                    <image>
+                        <path></path>
+                        <url>https://avatars.mds.yandex.net/i?id=d4d2f2a79f61f4c575a4097faf943bb1_l-11741829-images-thumbs</url>
+                    </image>
+                    <name>Конёк-Горбунок</name>
+                    <director>Олег Погодин</director>
+                    <rating>5.2</rating>
+                    <actors>
+                        <!-- Актеры фильма -->
+                        <actor>
+                            <name>Антон Шагин</name>
+                            <role>Иван-дурак</role>
+                        </actor>
+                        <actor>
+                            <name>Михаил Ефремов</name>
+                            <role>Царь</role>
+                        </actor>
+                        <actor>
+                            <name>Паулина Андреева</name>
+                            <role>Царь-девица</role>
+                        </actor>
+                    </actors>
+                </film>
+            </films>
+        </studio>
+
+        <studio found="1994">
+            <image>
+                    <path></path>
+                    <url>https://obe.ru/_next/image/?url=https%3A%2F%2Fwp.ibnd.ru%2Fwp-content%2Fuploads%2F2025%2F07%2Fbazelevs.jpg</url>
+            </image>
+            <name>Bazelevs</name>
+            <founder>Тимур Бекмамбетов</founder>
+            <films>
+                <!-- Фильмы студии -->
+                <film year="2022" genre="Комедия">
+                    <image>
+                        <path></path>
+                        <url>https://avatars.mds.yandex.net/i?id=d1ac3bad3c52948738c433bd9368a76b_l-16932681-images-thumbs</url>
+                    </image>
+                    <name>Ёлки 9</name>
+                    <director>Александра Лупашко, Сергей Наумов</director>
+                    <rating>5.9</rating>
+                    <actors>
+                        <!-- Актеры фильма -->
+                        <actor>
+                            <name>Ян Цапник</name>
+                            <role>Адвокат</role>
+                        </actor>
+                        <actor>
+                            <name>Фёдор Добронравов</name>
+                            <role>Василий</role>
+                        </actor>
+                        <actor>
+                            <name>Алексей Серебряков</name>
+                            <role>Валера</role>
+                        </actor>
+                    </actors>
+                </film>
+
+                <film year="2017" genre="Драма">
+                    <image>
+                        <path></path>
+                        <url>https://s00.yaplakal.com/pics/pics_preview/6/8/7/14803786.jpg</url>
+                    </image>
+                    <name>Время первых</name>
+                    <director>Дмитрий Киселёв</director>
+                    <rating>7.0</rating>
+                    <actors>
+                        <!-- Актеры фильма -->
+                        <actor>
+                            <name>Евгений Миронов</name>
+                            <role>космонавт Алексей Леонов</role>
+                        </actor>
+                        <actor>
+                            <name>Константин Хабенский</name>
+                            <role>командир «Восхода-2» Павел Беляев</role>
+                        </actor>
+                        <actor>
+                            <name>Владимир Ильин</name>
+                            <role>генеральный конструктор Сергей Королёв</role>
+                        </actor>
+                    </actors>
+                </film>
+            </films>
+        </studio>
+
+        <studio found="1996">
+            <image>
+                    <path></path>
+                    <url>https://upload.wikimedia.org/wikipedia/ru/1/15/Централ_Партнершип.png</url>
+            </image>
+            <name>Централ Партнершип</name>
+            <founder>Рубен Дишдишян</founder>
+            <films>
+                <!-- Фильмы студии -->
+                <film year="2025" genre="Фентези">
+                    <image>
+                        <path></path>
+                        <url>https://avatars.mds.yandex.net/i?id=84a8326c39e575a327f6a7b1c83c3f6e8a4d029a-5889061-images-thumbs</url>
+                    </image>
+                    <name>Алиса в Стране Чудес</name>
+                    <director>Юрий Хмельницкий</director>
+                    <rating>5.1</rating>
+                    <actors>
+                        <!-- Актеры фильма -->
+                        <actor>
+                            <name>Анна Пересильд</name>
+                            <role>Алиса</role>
+                        </actor>
+                        <actor>
+                            <name>Сергей Бурунов</name>
+                            <role>Синяя гусеница</role>
+                        </actor>
+                        <actor>
+                            <name>Милош Бикович</name>
+                            <role>Папа Алисы/шляпник</role>
+                        </actor>
+                    </actors>
+                </film>
+
+                <film year="2025" genre="Фантастика">
+                    <image>
+                        <path></path>
+                        <url>https://avatars.mds.yandex.net/i?id=251cc01f95041ed0caa454be191b4d3554a07262-16434058-images-thumbs</url>
+                    </image>
+                    <name>Кракен</name>
+                    <director>Николай Лебедев</director>
+                    <rating>7.7</rating>
+                    <actors>
+                    <!-- Актеры фильма -->
+                        <actor>
+                            <name>Александр Петров</name>
+                            <role>Виктор Воронин</role>
+                        </actor>
+                        <actor>
+                            <name>Алексей Гуськов</name>
+                            <role>Контр-адмирал Виктор Ольшанский</role>
+                        </actor>
+                        <actor>
+                            <name>Виктор Добронравов</name>
+                            <role>Александр Воронин</role>
+                        </actor>
+                    </actors>
+                </film>
+            </films>
+        </studio>
+    </studios>
+</cinema>
